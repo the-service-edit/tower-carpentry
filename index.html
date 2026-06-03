@@ -55,7 +55,7 @@
   /* Buttons */
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;
     font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:14.5px;font-weight:500;letter-spacing:0.01em;
-    padding:15px 30px;border-radius:6px;transition:all .4s var(--ease);cursor:pointer;border:1px solid transparent;}
+    padding:15px 30px;border-radius:6px;transition:all .4s var(--ease);cursor:pointer;border:1px solid transparent;white-space:nowrap;}
   .btn-navy{background:var(--navy);color:var(--cream);}
   .btn-navy:hover{background:var(--navy-2);transform:translateY(-1px);}
   .btn-outline{background:transparent;color:var(--navy);border-color:var(--navy);}
@@ -229,6 +229,10 @@
   @media(max-width:980px){
     .nav-mid,.nav-phone{display:none;}
     .burger{display:flex;}
+    .nav-right{gap:14px;}
+    .nav-quote{padding:11px 18px;font-size:13.5px;}
+    .logo .name{font-size:19px;}
+    .logo-mark{width:40px;height:40px;}
     .feat-grid{grid-template-columns:repeat(2,1fr);}
     .svc-grid{grid-template-columns:1fr;gap:28px;}
     .contact-grid{grid-template-columns:1fr;gap:44px;}
