@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Carpenter in Perth | Media Walls, Fireplaces, Custom Doors &amp; Joinery — Tower Carpentry</title>
+<title>Carpenter in Perth | Media Walls, Fireplaces, Custom Doors &amp; Joinery | Tower Carpentry</title>
 <meta name="description" content="High-quality finish carpentry and bespoke joinery for Perth homes. Custom woodwork, media walls, wall panelling, custom doors and restoration across the Perth metro.">
 <meta name="keywords" content="Carpenter Perth, Custom Joinery Perth, Media Wall Perth, Wall Panelling Perth, Custom Doors Perth, Bespoke Carpentry Perth, Finish Carpentry Perth">
 <meta name="robots" content="index, follow">
 <meta name="theme-color" content="#15263B">
-<meta property="og:title" content="Carpenter in Perth | Media Walls, Fireplaces, Custom Doors & Joinery — Tower Carpentry">
+<meta property="og:title" content="Carpenter in Perth | Media Walls, Fireplaces, Custom Doors & Joinery | Tower Carpentry">
 <meta property="og:description" content="High-quality finish carpentry and bespoke joinery for Perth homes.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_AU">
@@ -55,7 +55,7 @@
   /* Buttons */
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;
     font-family:'Helvetica Neue',Helvetica,Arial,sans-serif;font-size:14.5px;font-weight:500;letter-spacing:0.01em;
-    padding:15px 30px;border-radius:6px;transition:all .4s var(--ease);cursor:pointer;border:1px solid transparent;white-space:nowrap;}
+    padding:15px 30px;border-radius:6px;transition:all .4s var(--ease);cursor:pointer;border:1px solid transparent;}
   .btn-navy{background:var(--navy);color:var(--cream);}
   .btn-navy:hover{background:var(--navy-2);transform:translateY(-1px);}
   .btn-outline{background:transparent;color:var(--navy);border-color:var(--navy);}
@@ -229,10 +229,6 @@
   @media(max-width:980px){
     .nav-mid,.nav-phone{display:none;}
     .burger{display:flex;}
-    .nav-right{gap:14px;}
-    .nav-quote{padding:11px 18px;font-size:13.5px;}
-    .logo .name{font-size:19px;}
-    .logo-mark{width:40px;height:40px;}
     .feat-grid{grid-template-columns:repeat(2,1fr);}
     .svc-grid{grid-template-columns:1fr;gap:28px;}
     .contact-grid{grid-template-columns:1fr;gap:44px;}
@@ -302,7 +298,7 @@ footer .logo-mark{width:48px;height:48px;}
 <section class="hero" id="top">
   <div class="hero-bg" id="heroBg"></div>
   <div class="wrap hero-inner">
-    <h1 class="reveal">Craftsmanship<br>in Every Detail</h1>
+    <h1 class="reveal">Carpentry worth<br>showing off.</h1>
     <p class="reveal d1">Expert woodworking and custom carpentry services across Perth.</p>
     <a href="#contact" class="btn btn-navy reveal d2">Get a Quote</a>
   </div>
@@ -431,7 +427,7 @@ footer .logo-mark{width:48px;height:48px;}
         <form id="quoteForm" action="https://api.web3forms.com/submit" method="POST">
           <!-- TODO: replace with Tower Carpentry's own Web3Forms access key (free at web3forms.com using towercarp@gmail.com) -->
           <input type="hidden" name="access_key" value="YOUR-WEB3FORMS-ACCESS-KEY">
-          <input type="hidden" name="subject" value="New quote enquiry — Tower Carpentry website">
+          <input type="hidden" name="subject" value="New quote enquiry - Tower Carpentry website">
           <input type="hidden" name="from_name" value="Tower Carpentry Website">
           <input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
           <div class="field">
@@ -514,7 +510,7 @@ footer .logo-mark{width:48px;height:48px;}
     try{
       const r=await fetch(form.action,{method:'POST',body:new FormData(form),headers:{'Accept':'application/json'}});
       const d=await r.json();
-      if(d.success){form.reset();status.textContent='Thanks — your enquiry is on its way. Anthony will be in touch soon.';status.className='form-status ok show';}
+      if(d.success){form.reset();status.textContent='Thanks, your enquiry is on its way. Anthony will be in touch soon.';status.className='form-status ok show';}
       else{status.textContent='Something went wrong. Please call 0406 110 142 or email towercarp@gmail.com.';status.className='form-status err show';}
     }catch(err){status.textContent='Something went wrong. Please call 0406 110 142 or email towercarp@gmail.com.';status.className='form-status err show';}
     finally{btn.textContent=orig;btn.disabled=false;}
